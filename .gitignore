@@ -1,0 +1,7 @@
+build
+build.bat
+
+CMakeFiles
+CMakeCache.txt
+
+data
